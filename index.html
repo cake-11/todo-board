@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my-demo</title>
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>📋 今日任务</h1>
+        <p id="clock">--:--:--</p>
+      </header>
+
+      <div class="input-area">
+        <input type="text" id="taskInput" placeholder="写一个前端小项目..." />
+        <button id="addBtn">➕ 添加任务</button>
+      </div>
+
+      <div class="board">
+        <div class="column">
+          <h2>⏳ 进行中 (<span id="pendingCount">0</span>)</h2>
+          <ul id="pendingList"></ul>
+        </div>
+        <div class="column">
+          <h2>✅ 已完成 (<span id="doneCount">0</span>)</h2>
+          <ul id="doneList"></ul>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
